@@ -1,0 +1,56 @@
+.wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 20px;
+  border: 1px solid rgba(128, 128, 128, 0.25);
+  border-radius: 16px;
+  background: rgba(128, 128, 128, 0.07);
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  margin: 0 !important;
+}
+
+.fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: rgba(128, 128, 128, 0.2);
+  font-weight: 700;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.version {
+  font-size: 0.8rem;
+  opacity: 0.6;
+}
+
+.name {
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.arrow {
+  font-size: 1.4rem;
+  opacity: 0.4;
+}
