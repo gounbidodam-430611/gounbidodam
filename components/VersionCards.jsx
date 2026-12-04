@@ -4,7 +4,10 @@ export default function VersionCards({ items = [] }) {
   return (
     <div className={styles.grid}>
       {items.map((item, i) => (
-        <div key={i} className={styles.card}>
+        <div
+key={i}
+  className={`${styles.card} ${item.theme === 'light' ? styles.light : styles.dark}`}
+>
           <div className={styles.appFrame}>
             {item.appIcon && (
               <img
