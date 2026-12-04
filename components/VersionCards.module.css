@@ -16,24 +16,18 @@
   text-align: center;
 }
 
-/* 검정 카드 */
+/* 왼쪽: 어두운 사이트 바탕에 어울리는 반투명 회색 */
 .dark {
-  background: #000;
-  color: #fff;
-  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(128, 128, 128, 0.06);
+  border: 1px solid rgba(128, 128, 128, 0.25);
 }
-.dark .divider { background: rgba(255, 255, 255, 0.35); }
-.dark .appFrame { border: 1px solid rgba(255, 255, 255, 0.25); }
 
-/* 흰색 카드 */
+/* 오른쪽: 흰색 바탕 */
 .light {
   background: #fff;
-  color: #111;
   border: 1px solid #fff;
+  color: #111;
 }
-.light .divider { background: rgba(0, 0, 0, 0.25); }
-.light .appFrame { border: 1px solid rgba(0, 0, 0, 0.1); }
-.light .partnerText { filter: invert(1); }
 
 .appFrame {
   display: flex;
@@ -98,4 +92,14 @@
 
 .partnerName {
   font-weight: 700;
+}
+
+/* 흰 카드: 흰 글씨 로고를 검게 */
+.light .partnerText {
+  filter: invert(1);
+}
+
+/* 사이트가 라이트 모드일 때, 반투명 카드의 흰 글씨 로고를 검게 */
+:global(html:not(.dark)) .dark .partnerText {
+  filter: invert(1);
 }
