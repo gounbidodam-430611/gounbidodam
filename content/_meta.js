@@ -1,5 +1,5 @@
 export default {
-  'sep-top': { type: 'separator', title: 'GOUNBIDODAM' },
+  'sep-top': { type: 'separator', title: '고운비도담' },
   index: '스튜디오 소개',
   'sep-0': { type: 'separator', title: 'Apps' },
   'money-keeper': '나만의 가계부',

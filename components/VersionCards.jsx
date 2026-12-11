@@ -23,7 +23,7 @@ export default function VersionCards({ items = [] }) {
 
           <div className={styles.divider} />
 
-          <div className={styles.label}>개발 파트너</div>
+          <div className={styles.label}>함께한 AI</div>
           <div className={styles.partner}>
             {item.partnerSymbol && (
               <img className={styles.partnerSymbol} src={item.partnerSymbol} alt="" />
